@@ -1,6 +1,5 @@
 # Challenger 2 TES for Gunner HEAT PC
-
-[Download v0.1.31 · 下载模组](https://github.com/DDDDWWWWDZW/Challenger-2-TES-Mods-For-GHPC/releases/download/v0.1.31/Challenger2TES-0.1.31.zip) · [Releases · 发布记录](https://github.com/DDDDWWWWDZW/Challenger-2-TES-Mods-For-GHPC/releases)
+[Releases · 发布记录](https://github.com/DDDDWWWWDZW/Challenger-2-TES-Mods-For-GHPC/releases)
 
 ## Description
 
